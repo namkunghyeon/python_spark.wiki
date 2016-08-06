@@ -1,3 +1,3 @@
-install
+**Install**
  - spark
  - python-spark
